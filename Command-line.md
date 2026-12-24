@@ -23,6 +23,7 @@ conky-studio set gotham --align top-right --gap-x 40     # position
 conky-studio set gotham --opacity 60                     # background, from 0 to 100
 conky-studio set gotham --screen 1                       # second screen
 conky-studio set gotham --layer above                    # above the windows
+conky-studio set gotham --save-in-theme                  # write position and opacity in the theme
 conky-studio set gotham --reset-placement                # back to the theme's own position
 ```
 

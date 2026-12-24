@@ -39,11 +39,14 @@ The widget now runs on its own: you can close conky studio.
 
 ## 5. Choose its place
 
-Open the settings of the theme from its card:
+Open the settings of the theme with the gear of its card. They open as a page of the window; the arrow at the top left goes back to the gallery.
 
 ![The settings of a theme](https://raw.githubusercontent.com/ypothin/conky-studio/master/docs/screenshots/theme-details.png)
 
 Choose the screen, the position, and the distance from the edges. The widget moves as you change them.
+You can also drag the blue rectangle with the mouse, even onto another screen.
+
+These choices are yours alone. To share the theme with them, click **Save** next to **Save in the theme**: the position and the transparency are written in it. The screen is not, since it depends on the computer.
 
 ## 6. Start it at login
 

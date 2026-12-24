@@ -11,7 +11,7 @@
 
 | Page | What you will find |
 |---|---|
-| [Theme editor](Theme-editor) | Blocks, elements, layers, styles, keyboard shortcuts |
+| [Theme editor](Theme-editor) | Blocks, elements, layers, styles, zoom, keyboard shortcuts |
 | [Frosted glass](Frosted-glass) | The blurred wallpaper behind a block |
 | [Variables](Variables) | What a text can show, with examples to copy |
 | [Importing themes](Importing-themes) | Archives, missing fonts, broken paths, old 1.9 themes |

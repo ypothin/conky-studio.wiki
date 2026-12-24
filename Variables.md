@@ -61,6 +61,18 @@ Replace `BAT0` with the name of yours.
 | Charge | `${battery_percent BAT0}%` | 79% |
 | Time left | `${battery_time BAT0}` | 3h 12m |
 
+### More in the menu
+
+The **{x}** menu also offers:
+
+| Category | What |
+|---|---|
+| World clock | `${tztime Asia/Tokyo %H:%M}` and 10 other cities: replace the zone with yours, from `timedatectl list-timezones` |
+| Keyboard | Caps Lock and Num Lock |
+| User and session | Workspace number and name (X11 only) |
+| Sound | Volume, muted, microphone volume (with `pactl`) |
+| Graphics card | Usage, temperature, memory… (NVIDIA with `nvidia-smi`, or AMD), only shown when the computer has one |
+
 ## The result of a command
 
 `${execi SECONDS COMMAND}` runs a command every so many seconds and shows what it prints:

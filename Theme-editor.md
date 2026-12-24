@@ -10,6 +10,8 @@ Nothing is written to the theme until you save (Ctrl+S). Each save keeps the [pr
 
 A theme in the old syntax is [converted](Importing-themes#themes-for-conky-19) first. A read-only theme, such as one in `/etc/conky`, can be copied to edit it.
 
+The editor opens in the same window, above the gallery or the settings of the theme; its arrow goes back there. In the Layout tab, the buttons at both ends of the bar fold the left panel (elements and layers, F9) and the right panel (properties, Shift+F9), to give the frame the whole width.
+
 ## Frame, blocks and elements
 
 - The **frame** is the widget itself.
@@ -29,6 +31,7 @@ A theme in the old syntax is [converted](Importing-themes#themes-for-conky-19) f
 | Processor cores | Usage of each core |
 | Memory | RAM and swap |
 | Disk | Space used, and activity |
+| Disks and drives | Every disk, with the external drives as soon as they are plugged in; or the external drives only |
 | Network | Download and upload speeds |
 | Battery | Charge and state |
 | Processes | The busiest processes |
@@ -52,6 +55,7 @@ The **Layers** tab on the left shows the blocks and their elements as a tree, th
 ## Place and resize
 
 - Drag to move. Arrow keys move by one pixel.
+- **Zoom** to place to the pixel: Ctrl + wheel or a pinch zooms around the pointer, up to 3200 %. From 800 %, each pixel of the widget is outlined. **Ctrl + drag**, the wheel or the middle button moves the view, to reach every part of the frame. The buttons at the bottom right, which you can move by their handle, zoom, show the actual size, or fit the frame back to the window, and show the position of the pointer in widget pixels.
 - The **corner handle** resizes an element with its text, bars and gauges. Its block grows if needed.
 - The handle on the **right edge** changes only its width.
 - **Center** buttons place the selection in the middle of its block or of the frame.
@@ -82,13 +86,19 @@ The **Layers** tab on the left shows the blocks and their elements as a tree, th
 | Arrows | Move by one pixel |
 | + and − | Larger, smaller, keeping proportions |
 | G | Center guides |
+| Ctrl++ and Ctrl+− | Zoom in, zoom out |
+| Ctrl+0 | Fit the frame to the window |
+| Ctrl+1 | Actual size |
+| Ctrl + drag, wheel, middle button | Move the view |
+| F9, Shift+F9 | Show or fold the left panel (elements, layers), the right panel (properties) |
+| Ctrl+? | All the shortcuts, in a window |
 | F2 | Rename, in the Layers tab |
 
 A pasted element goes right below the selected one. Press Ctrl+V five times and you get five, one under the other.
 
 ## Preview on the desktop
 
-The **Preview** switch runs the theme with conky, at its real place. It follows each change, saved or not. If conky or the code has an error, a banner shows it. If the theme was already running, its own widget is paused meanwhile.
+The **Preview** switch runs the theme with conky, at its real place. It follows each change, saved or not. If conky or the code has an error, a banner shows it. If the theme was already running, its own widget is paused meanwhile. The button next to the switch minimizes the window, to see the widget on the desktop; click conky studio in the dock to come back.
 
 ## Turn an existing theme into elements
 
